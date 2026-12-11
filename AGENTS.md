@@ -11,7 +11,7 @@ Turborepo monorepo with three apps and a shared package:
 
 Setup:
 
-- Use Node.js `22+`
+- Use Node.js `24+`
 - Run `npm install` at the repo root
 
 Root commands:
